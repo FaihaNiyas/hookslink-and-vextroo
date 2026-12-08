@@ -22,8 +22,7 @@ const LINKS = {
     { type: "facebook",  label: "Facebook",  handle: "Vextroo Group",      url: "https://www.facebook.com/profile.php?id=61579040904026" },
     { type: "instagram", label: "Instagram", handle: "@vextro_group",      url: "https://www.instagram.com/vextro_group" },
     { type: "web",       label: "Website",   handle: "vextroo.co.uk",      url: "https://vextroo.co.uk" },
-    // TODO: replace with Vextroo's real TikTok profile link, for example https://www.tiktok.com/@yourname
-    { type: "tiktok",    label: "TikTok",    handle: "Vextroo Group",      url: "https://www.tiktok.com/" },
+    { type: "tiktok",    label: "TikTok",    handle: "Vextroo Group",      url: "https://www.tiktok.com/@vextroo5" },
     { type: "mail",      label: "Email",     handle: "info@vextroo.co.uk", url: "mailto:info@vextroo.co.uk" }
   ]
 };
